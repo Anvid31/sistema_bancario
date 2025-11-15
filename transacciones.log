@@ -1,0 +1,47 @@
+2025-11-14 20:59:32 - INFO - Cuenta creada: 001 - Titular: Juan Pérez - Saldo inicial: $1,000,000.00
+2025-11-14 20:59:32 - INFO - Cuenta creada: 002 - Titular: María García - Saldo inicial: $500,000.00
+2025-11-14 20:59:32 - INFO - Cuenta creada: 003 - Titular: Carlos López - Saldo inicial: $5,000,000.00
+2025-11-14 20:59:32 - INFO - Depósito en 001: $500,000.00 - Nuevo saldo: $1,500,000.00
+2025-11-14 20:59:32 - INFO - Retiro con sobregiro en 002: $600,000.00 - Saldo: $-100,000.00
+2025-11-14 20:59:32 - INFO - Depósito en 003: $1,000,000.00 - Nuevo saldo: $6,000,000.00
+2025-11-14 20:59:32 - INFO - Retiro de 001: $200,000.00 - Nuevo saldo: $1,300,000.00
+2025-11-14 20:59:32 - INFO - Depósito en 003: $200,000.00 - Nuevo saldo: $6,200,000.00
+2025-11-14 20:59:32 - INFO - Transferencia exitosa: 001 \u2192 003: $200,000.00
+2025-11-14 20:59:32 - INFO - Retiro de 003: $1,500,000.00 - Nuevo saldo: $4,700,000.00
+2025-11-14 20:59:32 - INFO - Compra de acciones en 003: Apple - 10 acciones
+2025-11-14 20:59:32 - INFO - Retiro de 003: $1,000,000.00 - Nuevo saldo: $3,700,000.00
+2025-11-14 20:59:32 - INFO - Compra de acciones en 003: Google - 5 acciones
+2025-11-14 20:59:32 - INFO - Interés aplicado en 001: $2,166.67
+2025-11-14 20:59:32 - INFO - Comisión aplicada en 002: $5,000.00
+2025-11-14 20:59:32 - INFO - Rendimiento aplicado en 003: $26,208.33
+2025-11-14 20:59:32 - INFO - Comisión aplicada en 003: $18,631.04
+2025-11-14 20:59:32 - INFO - Procesamiento mensual completado: 3 cuentas
+2025-11-14 20:59:32 - WARNING - Intento de retiro inválido en 001: $-1000
+2025-11-14 20:59:32 - WARNING - Límite de sobregiro excedido en 002
+2025-11-14 20:59:32 - WARNING - Intento de depósito inválido en 003: $0
+2025-11-14 20:59:45 - INFO - Cuenta creada: 001 - Titular: Juan Pérez - Saldo inicial: $1,000,000.00
+2025-11-14 20:59:45 - INFO - Cuenta creada: 002 - Titular: María García - Saldo inicial: $500,000.00
+2025-11-14 20:59:45 - INFO - Cuenta creada: 003 - Titular: Carlos López - Saldo inicial: $5,000,000.00
+2025-11-14 20:59:45 - INFO - Depósito en 001: $500,000.00 - Nuevo saldo: $1,500,000.00
+2025-11-14 20:59:45 - INFO - Retiro con sobregiro en 002: $600,000.00 - Saldo: $-100,000.00
+2025-11-14 20:59:45 - INFO - Depósito en 003: $1,000,000.00 - Nuevo saldo: $6,000,000.00
+2025-11-14 20:59:45 - INFO - Retiro de 001: $200,000.00 - Nuevo saldo: $1,300,000.00
+2025-11-14 20:59:45 - INFO - Depósito en 003: $200,000.00 - Nuevo saldo: $6,200,000.00
+2025-11-14 20:59:45 - INFO - Transferencia exitosa: 001 \u2192 003: $200,000.00
+2025-11-14 20:59:45 - INFO - Retiro de 003: $1,500,000.00 - Nuevo saldo: $4,700,000.00
+2025-11-14 20:59:45 - INFO - Compra de acciones en 003: Apple - 10 acciones
+2025-11-14 20:59:45 - INFO - Retiro de 003: $1,000,000.00 - Nuevo saldo: $3,700,000.00
+2025-11-14 20:59:45 - INFO - Compra de acciones en 003: Google - 5 acciones
+2025-11-14 20:59:45 - INFO - Interés aplicado en 001: $2,166.67
+2025-11-14 20:59:45 - INFO - Comisión aplicada en 002: $5,000.00
+2025-11-14 20:59:45 - INFO - Rendimiento aplicado en 003: $26,208.33
+2025-11-14 20:59:45 - INFO - Comisión aplicada en 003: $18,631.04
+2025-11-14 20:59:45 - INFO - Procesamiento mensual completado: 3 cuentas
+2025-11-14 20:59:45 - WARNING - Intento de retiro inválido en 001: $-1000
+2025-11-14 20:59:45 - WARNING - Límite de sobregiro excedido en 002
+2025-11-14 20:59:45 - WARNING - Intento de depósito inválido en 003: $0
+2025-11-14 21:00:47 - INFO - Cuenta creada: 213123 - Titular: Juan DA - Saldo inicial: $2,000.00
+2025-11-14 21:01:08 - INFO - Cuenta creada: 14214 - Titular: DAJSd - Saldo inicial: $151,242.00
+2025-11-14 21:01:10 - INFO - Interés aplicado en 213123: $3.33
+2025-11-14 21:01:10 - INFO - Comisión aplicada en 14214: $5,000.00
+2025-11-14 21:01:10 - INFO - Procesamiento mensual completado: 2 cuentas
